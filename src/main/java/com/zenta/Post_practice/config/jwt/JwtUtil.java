@@ -1,4 +1,4 @@
-package com.zenta.Post_practice.config;
+package com.zenta.Post_practice.config.jwt;
 
 import com.zenta.Post_practice.entity.UserRoleEnum;
 import io.jsonwebtoken.*;

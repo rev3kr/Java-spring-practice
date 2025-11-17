@@ -1,6 +1,6 @@
 package com.zenta.Post_practice.service;
 
-import com.zenta.Post_practice.config.JwtUtil;
+import com.zenta.Post_practice.config.jwt.JwtUtil;
 import com.zenta.Post_practice.dto.LoginRequestDto;
 import com.zenta.Post_practice.entity.UserRoleEnum;
 import com.zenta.Post_practice.dto.SignUpRequestDto;
